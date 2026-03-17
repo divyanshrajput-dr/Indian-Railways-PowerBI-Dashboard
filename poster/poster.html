@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Railways Analysis - Multi Image Poster</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #e5e7eb;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            color: #1f2937;
+        }
+
+        #poster-container {
+            width: 1400px; /* A3 Landscape */
+            height: 990px;
+            background-color: white;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* Header Gradient */
+        .header-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+            color: white;
+        }
+
+        /* Card Styling */
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 16px;
+            border: 1px solid #e5e7eb;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-title {
+            color: #1e3a8a;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 0.95rem;
+            border-bottom: 2px solid #93c5fd;
+            padding-bottom: 6px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Image Placeholder Styles */
+        .img-placeholder {
+            background-color: #f3f4f6;
+            border: 2px dashed #d1d5db;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #9ca3af;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .img-label {
+            position: absolute;
+            top: 0;
+            left: 0;
+            background: #1e3a8a;
+            color: white;
+            font-size: 10px;
+            font-weight: bold;
+            padding: 4px 8px;
+            border-bottom-right-radius: 6px;
+            z-index: 10;
+        }
+
+        /* Process Steps */
+        .step-item { display: flex; flex-direction: column; align-items: center; position: relative; z-index: 10; }
+        .step-circle { width: 32px; height: 32px; background-color: #1e3a8a; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.8rem; margin-bottom: 4px; }
+        .custom-list li { margin-bottom: 6px; padding-left: 16px; position: relative; font-size: 0.85rem; line-height: 1.4; }
+        .custom-list li::before { content: "•"; color: #2563eb; font-weight: bold; position: absolute; left: 0; font-size: 1.2em; line-height: 1; }
+
+    </style>
+</head>
+<body>
+
+    <div id="poster-container">
+        
+        <!-- HEADER -->
+        <header class="header-bg px-10 py-5 flex justify-between items-center shrink-0">
+            <div>
+                <p class="text-blue-200 font-bold tracking-widest text-xs mb-1 uppercase">Assignment 3: Data-Driven Insights</p>
+                <h1 class="text-4xl font-extrabold mb-1 leading-tight">Performance Analysis of Indian Railways</h1>
+                <h2 class="text-xl font-light text-blue-100">Operational, Financial & Traffic Metrics (2023-24)</h2>
+            </div>
+            <div class="text-right border-l-2 border-blue-400 pl-6">
+                <p class="text-lg font-bold">Divyansh Rajput</p>
+                <p class="text-sm opacity-90">500123839 | B.Tech CSE (DS)</p>
+                <p class="mt-1 text-xs font-semibold bg-white/20 px-2 py-1 rounded inline-block">Guide: Dr. Sachi Choudhary</p>
+            </div>
+        </header>
+
+        <!-- MAIN BODY: 3 Columns -->
+        <div class="flex-grow p-6 grid grid-cols-12 gap-5 overflow-hidden h-full">
+
+            <!-- LEFT COLUMN (Context) - Span 3 -->
+            <div class="col-span-3 flex flex-col gap-4 h-full">
+                <!-- Abstract -->
+                <div class="card shrink-0">
+                    <h3 class="card-title"><i class="fas fa-align-left"></i> Abstract</h3>
+                    <p class="text-xs text-gray-600 leading-relaxed text-justify">
+                        This project analyzes the <strong>Indian Railways Annual Statistical Publication 2023-24</strong>, transforming raw PDF tables into a dynamic Power BI dashboard. It highlights trends in <strong>freight dominance</strong> and <strong>investment</strong>, providing a framework for evaluating operational efficiency.
+                    </p>
+                </div>
+
+                <!-- Motivation -->
+                <div class="card shrink-0">
+                    <h3 class="card-title"><i class="fas fa-lightbulb"></i> Motivation</h3>
+                    <p class="text-xs text-gray-600 mb-2"><strong>Relevance:</strong> Railways are the backbone of India's logistics (SDG-9).</p>
+                    <p class="text-xs text-gray-600"><strong>Goal:</strong> To decode complex public reports and track infrastructure ROI.</p>
+                </div>
+
+                <!-- Objectives -->
+                <div class="card flex-grow">
+                    <h3 class="card-title"><i class="fas fa-bullseye"></i> Objectives</h3>
+                    <ul class="text-xs text-gray-600 custom-list">
+                        <li><strong>Operational:</strong> Analyze traffic units & rolling stock.</li>
+                        <li><strong>Financial:</strong> Evaluate Capital Investment (2023 vs 2024).</li>
+                        <li><strong>Comparative:</strong> Freight vs. Passenger revenue disparity.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CENTER COLUMN (VISUALS) - Span 6 (Wider) -->
+            <div class="col-span-6 flex flex-col gap-4 h-full">
+                
+                <!-- 1. MAIN DASHBOARD (Large) -->
+                <div class="card flex-grow-[2] p-1 border-2 border-blue-900 overflow-hidden relative group">
+                    <div class="img-label">FIG 1: POWER BI DASHBOARD</div>
+                    <div class="flex-grow bg-gray-50 flex items-center justify-center overflow-hidden h-full w-full">
+                         <!-- MAIN IMAGE SOURCE -->
+                         <img src="image_fdbd5b.png" alt="Main Dashboard" class="w-full h-full object-contain"
+                              onerror="this.onerror=null; this.src='https://placehold.co/800x600?text=Main+Dashboard\n(Save+image_fdbd5b.png)';">
+                    </div>
+                </div>
+
+                <!-- 2. SUPPORTING VISUALS (Two Smaller Images Side-by-Side) -->
+                <div class="flex-grow-[1] grid grid-cols-2 gap-4 h-40">
+                    
+                    <!-- Slot 1: Data Model -->
+                    <div class="card p-1 overflow-hidden relative">
+                        <div class="img-label">FIG 2: DATA MODEL (STAR SCHEMA)</div>
+                        <div class="img-placeholder h-full w-full">
+                            <!-- CHANGE 'image_1.png' to your filename -->
+                            <img src="image_1.png" alt="Data Model" class="w-full h-full object-contain"
+                                 onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-project-diagram text-2xl mb-2\'></i><span class=\'text-[10px]\'>Save image_1.png here</span>';">
+                        </div>
+                    </div>
+
+                    <!-- Slot 2: Raw Data / Cleaning -->
+                    <div class="card p-1 overflow-hidden relative">
+                        <div class="img-label">FIG 3: DATA CLEANING STEPS</div>
+                        <div class="img-placeholder h-full w-full">
+                             <!-- CHANGE 'image_2.png' to your filename -->
+                            <img src="image_2.png" alt="Cleaning Steps" class="w-full h-full object-contain"
+                                 onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-table text-2xl mb-2\'></i><span class=\'text-[10px]\'>Save image_2.png here</span>';">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN (Insights) - Span 3 -->
+            <div class="col-span-3 flex flex-col gap-4 h-full">
+                <!-- Key Insights -->
+                <div class="card flex-grow">
+                    <h3 class="card-title"><i class="fas fa-search-dollar"></i> Key Insights</h3>
+                    <div class="space-y-3 overflow-y-auto pr-1">
+                        <div class="bg-blue-50 p-3 rounded border-l-4 border-blue-600">
+                            <h5 class="font-bold text-blue-900 text-xs">Freight Dominance</h5>
+                            <p class="text-[11px] text-blue-800 mt-1 leading-tight">Freight tonnage (2209M) vastly exceeds passenger traffic. Logistics is the primary revenue engine.</p>
+                        </div>
+                        <div class="bg-indigo-50 p-3 rounded border-l-4 border-indigo-600">
+                            <h5 class="font-bold text-indigo-900 text-xs">Commodity Drivers</h5>
+                            <p class="text-[11px] text-indigo-800 mt-1 leading-tight"><strong>Coal, Iron & Steel, and Cement</strong> account for >60% of freight share.</p>
+                        </div>
+                        <div class="bg-teal-50 p-3 rounded border-l-4 border-teal-600">
+                            <h5 class="font-bold text-teal-900 text-xs">Investment Focus</h5>
+                            <p class="text-[11px] text-teal-800 mt-1 leading-tight">Capital is heavily allocated to "Gross Traffic Receipts" & operational maintenance.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conclusion -->
+                <div class="card bg-slate-800 border-none text-white shrink-0">
+                    <h3 class="card-title text-white border-slate-600"><i class="fas fa-clipboard-check"></i> Conclusion</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed text-justify">
+                        The analysis confirms Indian Railways' strategy: <strong>Stable passenger service subsidized by aggressive freight logistics</strong>. The dashboard transforms static data into actionable planning insights.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- FOOTER: FLOWCHART -->
+        <div class="bg-white px-8 py-3 border-t border-gray-200 shrink-0">
+            <h3 class="text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2 text-center">Data Methodology</h3>
+            <div class="flex justify-between items-center relative max-w-4xl mx-auto">
+                <div class="absolute top-3 left-0 w-full h-0.5 bg-gray-200 -z-0"></div>
+                <div class="step-item w-1/4">
+                    <div class="step-circle bg-gray-700"><i class="fas fa-file-pdf"></i></div>
+                    <p class="text-[10px] font-bold text-gray-700">EXTRACTION</p>
+                </div>
+                <div class="step-item w-1/4">
+                    <div class="step-circle bg-blue-600"><i class="fas fa-filter"></i></div>
+                    <p class="text-[10px] font-bold text-blue-900">CLEANING</p>
+                </div>
+                <div class="step-item w-1/4">
+                    <div class="step-circle bg-blue-500"><i class="fas fa-database"></i></div>
+                    <p class="text-[10px] font-bold text-blue-900">MODELING</p>
+                </div>
+                <div class="step-item w-1/4">
+                    <div class="step-circle bg-teal-500"><i class="fas fa-chart-line"></i></div>
+                    <p class="text-[10px] font-bold text-teal-900">VISUALIZATION</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
